@@ -42,8 +42,8 @@ I build web apps and data tools in Tashkent, Uzbekistan, mostly for students, sc
 ## 📊 GitHub stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=baxromovsalohiddin&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=baxromovsalohiddin&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=baxromovsalohiddin&theme=tokyonight" alt="GitHub stats" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=baxromovsalohiddin&theme=tokyonight" alt="Top languages" />
   <br />
   <img src="https://streak-stats.demolab.com?user=baxromovsalohiddin&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </div>
